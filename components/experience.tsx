@@ -41,25 +41,25 @@ export default function Experience() {
         'Delivered 3 scalable applications with the MERN stack.',
         'Optimized APIs for AWS-hosted solutions, enhancing backend efficiency by 15%.',
       ],
-    },
-    {
-      company: 'Simplem Solutions',
-      position: 'MERN Stack Developer',
-      period: 'Jun 2023 – Oct 2023',
-      description: [
-        'Constructed robust LMS web applications with efficient SQL database integrations, enhancing user data retrieval by 20%.',
-        'Implemented responsive front-end designs to improve the mobile experience for over 500 daily users.',
-      ],
-    },
-    {
-      company: 'LueurTech Software Solutions',
-      position: 'MERN Stack Intern',
-      period: 'Feb 2023 – May 2023',
-      description: [
-        'Built an interior design website using React, Tailwind CSS, Firebase, Node.js, Express.js, and MongoDB.',
-        'Used Firebase Analytics to identify and resolve 50+ user issues post-launch.',
-      ],
-    },
+    }
+    // {
+    //   company: 'Simplem Solutions',
+    //   position: 'MERN Stack Developer',
+    //   period: 'Jun 2023 – Oct 2023',
+    //   description: [
+    //     'Constructed robust LMS web applications with efficient SQL database integrations, enhancing user data retrieval by 20%.',
+    //     'Implemented responsive front-end designs to improve the mobile experience for over 500 daily users.',
+    //   ],
+    // },
+    // {
+    //   company: 'LueurTech Software Solutions',
+    //   position: 'MERN Stack Intern',
+    //   period: 'Feb 2023 – May 2023',
+    //   description: [
+    //     'Built an interior design website using React, Tailwind CSS, Firebase, Node.js, Express.js, and MongoDB.',
+    //     'Used Firebase Analytics to identify and resolve 50+ user issues post-launch.',
+    //   ],
+    // },
   ];
 
   return (
